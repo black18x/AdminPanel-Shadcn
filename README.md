@@ -77,7 +77,7 @@ If you want to update components using the Shadcn CLI (e.g., `npx shadcn@latest 
 Clone the project
 
 ```bash
-  git clone https://github.com/NafisRayan/AdminPanel-Shadcn
+  git clone https://github.com/black18x/AdminPanel-Shadcn
 ```
 
 Go to the project directory
